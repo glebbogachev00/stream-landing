@@ -40,32 +40,50 @@ The landing page is fully responsive and optimized for:
    cd stream-landing
    ```
 
-3. Open `index.html` in your browser or serve it using a local server:
+3. Open `public/index.html` in your browser or serve it using a local server:
    ```bash
    # Using Python
-   python -m http.server 8000
+   cd public && python -m http.server 8000
    
    # Using Node.js
-   npx serve .
+   npx serve public
    ```
+
+## Deploy to Vercel
+
+1. **Quick Deploy**: Click the button below to deploy directly to Vercel:
+   [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/glebbogachev00/stream-landing)
+
+2. **Manual Deployment**:
+   - Install Vercel CLI: `npm i -g vercel`
+   - Run `vercel` in the project directory
+   - Follow the prompts to deploy
+
+3. **GitHub Integration**:
+   - Connect your GitHub repository to Vercel
+   - Automatic deployments on every push to main branch
+   - Preview deployments for pull requests
 
 ## Project Structure
 
 ```
 stream-landing/
-├── index.html          # Main HTML file
-├── style.css           # CSS styles and theme variables
-├── script.js           # JavaScript functionality
-├── images/             # Image assets
-│   ├── logo.png
-│   ├── notes-graveyard.png
-│   ├── stream-ui.png
-│   ├── active.png
-│   ├── saved.png
-│   ├── add-ons.png
-│   ├── ai.png
-│   └── git.png
-└── README.md          # This file
+├── public/             # Static files for deployment
+│   ├── index.html      # Main HTML file
+│   ├── style.css       # CSS styles and theme variables
+│   ├── script.js       # JavaScript functionality
+│   └── images/         # Image assets
+│       ├── logo.png
+│       ├── notes-graveyard.png
+│       ├── stream-ui.png
+│       ├── active.png
+│       ├── saved.png
+│       ├── add-ons.png
+│       ├── ai.png
+│       └── git.png
+├── vercel.json         # Vercel deployment configuration
+├── .vercelignore       # Files to ignore during deployment
+└── README.md           # This file
 ```
 
 ## Key Sections

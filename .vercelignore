@@ -1,0 +1,16 @@
+# Development files
+.vscode/
+*.log
+.DS_Store
+
+# Git
+.git/
+.gitignore
+
+# Node modules (if any)
+node_modules/
+
+# Environment files
+.env
+.env.local
+.env.production
