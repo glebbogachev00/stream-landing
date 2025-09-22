@@ -1,0 +1,653 @@
+/* Theme Variables */
+:root {
+    --animation-duration: 0.3s;
+    --animation-easing: ease-in-out;
+}
+
+/* Dark Theme (Default) */
+.theme-dark {
+    --color-background: #000000;
+    --color-text: #ffffff;
+    --border-color: #333333;
+}
+
+/* Light Theme */
+.theme-light {
+    --color-background: #ffffff;
+    --color-text: #000000;
+    --border-color: #e5e5e5;
+}
+
+/* Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+    scroll-snap-type: y mandatory;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    transition: background-color var(--animation-duration) var(--animation-easing),
+                color var(--animation-duration) var(--animation-easing);
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+}
+
+.main-content {
+    /* Remove height constraint */
+}
+
+/* Hero Section - Full viewport height */
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    scroll-snap-align: start;
+    padding: 40px;
+}
+
+.logo-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+    text-align: center;
+    width: 100%;
+}
+
+.logo {
+    height: 200px;
+    width: auto;
+    max-width: 90vw;
+    transition: filter var(--animation-duration) var(--animation-easing);
+    object-fit: contain;
+}
+
+/* Quote Styles */
+.quote-container {
+    position: relative;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 0 20px;
+}
+
+.quote {
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 0;
+    font-family: 'Geist Mono', 'SF Mono', 'Monaco', 'Inconsolata', monospace;
+    font-weight: 400;
+    white-space: normal;
+    word-wrap: break-word;
+}
+
+/* Graveyard Section */
+.graveyard-section {
+    max-width: 800px;
+    text-align: left;
+    line-height: 1.8;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    scroll-snap-align: start;
+    padding: 40px;
+    margin: 0 auto;
+}
+
+.graveyard-image {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    margin: 0 auto 40px auto;
+    display: block;
+    border-radius: 12px;
+}
+
+.graveyard-title {
+    font-family: 'Geist Mono', 'SF Mono', 'Monaco', 'Inconsolata', monospace;
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 40px;
+    text-align: center;
+    color: var(--color-text);
+}
+
+.graveyard-text {
+    font-family: 'Geist Mono', 'SF Mono', 'Monaco', 'Inconsolata', monospace;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    color: var(--color-text);
+    text-align: center;
+}
+
+/* Problem Section */
+.problem-section {
+    max-width: 800px;
+    text-align: left;
+    line-height: 1.8;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    scroll-snap-align: start;
+    padding: 40px;
+    margin: 0 auto;
+}
+
+.problem-emoji {
+    font-size: 60px;
+    text-align: center;
+    margin-bottom: 40px;
+    filter: grayscale(100%);
+}
+
+.problem-text {
+    font-family: 'Geist Mono', 'SF Mono', 'Monaco', 'Inconsolata', monospace;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    color: var(--color-text);
+}
+
+/* UI Section */
+.ui-section {
+    max-width: 800px;
+    text-align: left;
+    line-height: 1.8;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    scroll-snap-align: start;
+    padding: 40px;
+    margin: 0 auto;
+}
+
+.ui-image {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    margin: 0 auto 40px auto;
+    display: block;
+    border-radius: 12px;
+}
+
+.ui-title {
+    font-family: 'Geist Mono', 'SF Mono', 'Monaco', 'Inconsolata', monospace;
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 40px;
+    text-align: center;
+    color: var(--color-text);
+}
+
+.ui-text {
+    font-family: 'Geist Mono', 'SF Mono', 'Monaco', 'Inconsolata', monospace;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    color: var(--color-text);
+    text-align: center;
+}
+
+/* Story Section (Active Notes) */
+.story-section {
+    max-width: 800px;
+    text-align: left;
+    line-height: 1.8;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    scroll-snap-align: start;
+    padding: 40px;
+    margin: 0 auto;
+}
+
+.story-image {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    margin: 0 auto 40px auto;
+    display: block;
+    border-radius: 12px;
+}
+
+.story-feature-title {
+    font-family: 'Geist Mono', 'SF Mono', 'Monaco', 'Inconsolata', monospace;
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0 0 15px 0;
+    color: var(--color-text);
+    text-align: center;
+}
+
+.story-text {
+    font-family: 'Geist Mono', 'SF Mono', 'Monaco', 'Inconsolata', monospace;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    color: var(--color-text);
+    text-align: center;
+}
+
+/* Final Section (Saved Notes) */
+.final-section {
+    max-width: 800px;
+    text-align: left;
+    line-height: 1.8;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    scroll-snap-align: start;
+    padding: 40px;
+    margin: 0 auto;
+}
+
+.final-image {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    margin: 0 auto 40px auto;
+    display: block;
+    border-radius: 12px;
+}
+
+.final-title {
+    font-family: 'Geist Mono', 'SF Mono', 'Monaco', 'Inconsolata', monospace;
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0 0 15px 0;
+    color: var(--color-text);
+    text-align: center;
+}
+
+.final-text {
+    font-family: 'Geist Mono', 'SF Mono', 'Monaco', 'Inconsolata', monospace;
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--color-text);
+    text-align: center;
+}
+
+/* Add-ons Section */
+.addons-section {
+    max-width: 800px;
+    text-align: left;
+    line-height: 1.8;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    scroll-snap-align: start;
+    padding: 40px;
+    margin: 0 auto;
+}
+
+.addons-image {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    margin: 0 auto 40px auto;
+    display: block;
+    border-radius: 12px;
+}
+
+.addons-title {
+    font-family: 'Geist Mono', 'SF Mono', 'Monaco', 'Inconsolata', monospace;
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0 0 15px 0;
+    color: var(--color-text);
+    text-align: center;
+}
+
+.addons-text {
+    font-family: 'Geist Mono', 'SF Mono', 'Monaco', 'Inconsolata', monospace;
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--color-text);
+    text-align: center;
+}
+
+/* AI Section */
+.ai-section {
+    max-width: 800px;
+    text-align: left;
+    line-height: 1.8;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    scroll-snap-align: start;
+    padding: 40px;
+    margin: 0 auto;
+}
+
+.ai-image {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    margin: 0 auto 40px auto;
+    display: block;
+    border-radius: 12px;
+}
+
+.ai-title {
+    font-family: 'Geist Mono', 'SF Mono', 'Monaco', 'Inconsolata', monospace;
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0 0 15px 0;
+    color: var(--color-text);
+    text-align: center;
+}
+
+.ai-text {
+    font-family: 'Geist Mono', 'SF Mono', 'Monaco', 'Inconsolata', monospace;
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--color-text);
+    text-align: center;
+}
+
+/* Different Section */
+.different-section {
+    max-width: 800px;
+    text-align: left;
+    line-height: 1.8;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    scroll-snap-align: start;
+    padding: 40px;
+    margin: 0 auto;
+}
+
+.different-emoji {
+    font-size: 60px;
+    text-align: center;
+    margin-bottom: 40px;
+    filter: grayscale(100%);
+}
+
+.different-title {
+    font-family: 'Geist Mono', 'SF Mono', 'Monaco', 'Inconsolata', monospace;
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0 0 15px 0;
+    color: var(--color-text);
+    text-align: center;
+}
+
+.different-text {
+    font-family: 'Geist Mono', 'SF Mono', 'Monaco', 'Inconsolata', monospace;
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--color-text);
+    text-align: center;
+}
+
+/* Try Section */
+.try-section {
+    max-width: 800px;
+    text-align: left;
+    line-height: 1.8;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    scroll-snap-align: start;
+    padding: 40px;
+    margin: 0 auto;
+}
+
+.try-emoji {
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 30px;
+    filter: grayscale(100%);
+}
+
+.try-title {
+    font-family: 'Geist Mono', 'SF Mono', 'Monaco', 'Inconsolata', monospace;
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0 0 30px 0;
+    color: var(--color-text);
+    text-align: center;
+}
+
+.try-button {
+    font-family: 'Geist Mono', 'SF Mono', 'Monaco', 'Inconsolata', monospace;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--color-background);
+    background-color: var(--color-text);
+    text-decoration: none;
+    padding: 20px 40px;
+    border-radius: 8px;
+    border: 2px solid var(--color-text);
+    transition: all 0.3s ease;
+    text-align: center;
+    display: inline-block;
+    margin: 0 auto;
+}
+
+.try-button:hover {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    transform: translateY(-2px);
+}
+
+/* Final Final Section */
+.final-final-section {
+    max-width: 800px;
+    text-align: left;
+    line-height: 1.8;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    scroll-snap-align: start;
+    padding: 40px;
+    margin: 0 auto;
+}
+
+.final-final-emoji {
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 30px;
+    filter: grayscale(100%);
+}
+
+.final-final-image {
+    width: 100%;
+    max-width: 60px;
+    height: auto;
+    margin: 0 auto 30px auto;
+    display: block;
+}
+
+.final-final-title {
+    font-family: 'Geist Mono', 'SF Mono', 'Monaco', 'Inconsolata', monospace;
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0 0 30px 0;
+    color: var(--color-text);
+    text-align: center;
+}
+
+.final-final-text {
+    font-family: 'Geist Mono', 'SF Mono', 'Monaco', 'Inconsolata', monospace;
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--color-text);
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.github-link {
+    color: var(--color-text);
+    text-decoration: underline;
+    transition: opacity 0.3s ease;
+}
+
+.github-link:hover {
+    opacity: 0.7;
+}
+
+.kofi-link {
+    color: var(--color-text);
+    text-decoration: underline;
+    transition: opacity 0.3s ease;
+}
+
+.kofi-link:hover {
+    opacity: 0.7;
+}
+
+
+/* Contact Section */
+.contact-section {
+    max-width: 800px;
+    text-align: left;
+    line-height: 1.8;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    scroll-snap-align: start;
+    padding: 40px;
+    margin: 0 auto;
+}
+
+.contact-emoji {
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 30px;
+    filter: grayscale(100%);
+}
+
+.contact-title {
+    font-family: 'Geist Mono', 'SF Mono', 'Monaco', 'Inconsolata', monospace;
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0 0 30px 0;
+    color: var(--color-text);
+    text-align: center;
+}
+
+.contact-text {
+    font-family: 'Geist Mono', 'SF Mono', 'Monaco', 'Inconsolata', monospace;
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--color-text);
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.contact-disclaimer {
+    font-family: 'Geist Mono', 'SF Mono', 'Monaco', 'Inconsolata', monospace;
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--color-text);
+    text-align: center;
+    margin-top: 20px;
+    opacity: 0.8;
+}
+
+.twitter-link {
+    color: var(--color-text);
+    text-decoration: underline;
+    transition: opacity 0.3s ease;
+}
+
+.twitter-link:hover {
+    opacity: 0.7;
+}
+
+/* End Section */
+.end-section {
+    max-width: 800px;
+    text-align: left;
+    line-height: 1.8;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    scroll-snap-align: start;
+    padding: 40px;
+    margin: 0 auto;
+}
+
+.end-emoji {
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 30px;
+    filter: grayscale(100%);
+}
+
+.end-title {
+    font-family: 'Geist Mono', 'SF Mono', 'Monaco', 'Inconsolata', monospace;
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0;
+    color: var(--color-text);
+    text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .main-content {
+        padding: 20px;
+        gap: 40px;
+    }
+    
+    .logo {
+        height: 80px;
+    }
+    
+    .logo-section {
+        gap: 20px;
+    }
+    
+    .quote {
+        font-size: 16px;
+        white-space: normal;
+    }
+    
+    .quote-container {
+        max-width: 90%;
+    }
+    
+    .story-section {
+        max-width: 100%;
+    }
+    
+    .story-title {
+        font-size: 20px;
+    }
+    
+    .story-text,
+    .story-list {
+        font-size: 14px;
+    }
+}
